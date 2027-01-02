@@ -18,7 +18,7 @@ use strict;
 use warnings;
 use utf8;
 
-our $VERSION = '0.71.1';
+our $VERSION = '0.72.0';
 
 use Carp qw(croak);
 use HTTP::Tiny ();
